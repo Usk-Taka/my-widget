@@ -1,6 +1,6 @@
 <resources>
-    <color name="black">#000000</color>
-    <color name="gold">#D8C08E</color>
+    <color name="black">#101010</color>
+    <color name="gold">#D6B77A</color>
     <style name="Theme.MyWidget" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/black</item>
     </style>

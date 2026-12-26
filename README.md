@@ -1,5 +1,28 @@
 # My Widget
-Galaxy S25向けウィジェットアプリ（STEP 1: 土台）。スマホのブラウザだけで操作できます。
+Galaxy S25向けウィジェットアプリ（STEP 1: 土台）。PCでも、スマホのブラウザだけでもビルドできます。
+
+## STEP 2の更新
+STEP 1版を入れている場合は、先にアンインストールしてください。バッテリー表示は ↻、アプリ起動時、約30分ごとに更新されます。
+
+## PCでビルドする（Windows）
+### Android Studioを使う場合
+1. 最新の安定版 Android Studio をインストール
+2. `my-widget.zip` を `C:\dev` など、日本語を含まない場所に展開
+3. 「Open」で `my-widget\android` フォルダを開き、同期が終わるまで待つ
+4. SDKの追加を求められたら許可する（Android SDK 36）
+5. S25で「開発者向けオプション」→「USBデバッグ」をオンにしてUSB接続し、▶ Run
+
+### コマンドで行う場合
+JDK 17と Android SDK（platforms;android-36、build-tools;36.0.0）を用意し、
+環境変数 `ANDROID_HOME` を設定してから `android` フォルダで実行します。
+
+```
+.\gradlew.bat testDebugUnitTest assembleDebug
+```
+Mac / Linuxは `./gradlew testDebugUnitTest assembleDebug`。
+APKは `android/app/build/outputs/apk/debug/app-debug.apk` にできます。
+
+## スマホだけでビルドする
 
 ## 1. GitHubへ配置
 1. github.com で新しいリポジトリを作成（「Add a README」にチェック）

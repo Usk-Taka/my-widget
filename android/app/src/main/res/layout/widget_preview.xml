@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_background" android:gravity="center_vertical"
+    android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingVertical="10dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:fontFamily="serif" android:text="— MY WIDGET" android:textColor="#D6B77A" android:textSize="11sp" />
+    <include layout="@layout/widget_clock" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="PERSONAL SPACE" android:textColor="#FFFFFF" android:textSize="11sp" />
+</LinearLayout>
